@@ -1,0 +1,6 @@
+# Ersetzt die application.yaml der Anwendung im Test-Classpath, mischt sich
+# nicht dazu. Ohne "never" liefe data.sql auch in den Tests mit.
+spring:
+  sql:
+    init:
+      mode: never
