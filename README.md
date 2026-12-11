@@ -28,3 +28,13 @@ Oberfläche unter http://localhost:8080, H2-Konsole unter http://localhost:8080/
 
 - `ddd-mit-spring-boot-3-tage.pdf`
 - `collaborative-data-modeling.pdf`
+- `supple-design.pdf`
+- `closure-of-operations.pdf`
+
+## Weiterführende Links
+
+Approval Testing und die Kata „Gilded Rose“ – ein Weg, Legacy-Code ohne vorhandene Tests
+unter Testabdeckung zu bringen, bevor man ihn refactort:
+
+- [Fun Refactoring! – Gilded Rose Kata, Hands-on with Approval Testing](https://www.youtube.com/watch?v=OdnV8hc9L7I)
+- [Gain CONFIDENCE With Approval Testing](https://www.youtube.com/watch?v=5H2s1knHUlA)
